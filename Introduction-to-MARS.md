@@ -1,5 +1,3 @@
-# Introduction to MARS
-
 Welcome to the MARS project, an innovative open-source mesh management library designed to handle N-dimensional elements (N <= 4). Developed with C++ and leveraging the power of template meta-programming, MARS provides compile-time dimensions of elements and vectors, enabling both performance optimizations and concise, reusable code.
 
 MARS is primarily designed to facilitate Adaptive Mesh Refinement (AMR) on GPUs, utilizing Space-Filling Curves (SFC) and octree building. It offers a comprehensive suite of mesh management features, including the use of both Morton and Hilbert curves. On top of these, MARS provides finite difference and finite element features for distributed computing, including overlapping domain decomposition, Degree of Freedom (DoF) handlers, DoF maps, and sparsity patterns. All these features are performance portable with Kokkos.
