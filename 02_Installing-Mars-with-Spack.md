@@ -1,5 +1,3 @@
-# Installing Mars with Spack
-
 This page provides instructions on how to install Mars, a Mesh Adaptive Refinement for Supercomputing, using Spack, a flexible package manager that supports multiple versions, configurations, platforms, and compilers.
 
 ## Prerequisites
